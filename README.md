@@ -2,7 +2,7 @@
 
 A small C11 library for representing optional values—that is, values ​​that may either be present or absent.
 
-La libreria utilizza strutture e macro per creare tipi opzionali, rappresentare l'assenza di un valore e recuperare in sicurezza il valore contenuto.
+The library uses structures and macros to create optional types, represent the absence of a value, and safely retrieve the contained value.
 
 ## Caratteristiche
 
