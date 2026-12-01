@@ -1,6 +1,6 @@
 # Optional - Optional values ​​in C
 
-Una piccola libreria in C11 per rappresentare valori opzionali, cioè valori che possono essere presenti oppure assenti.
+A small C11 library for representing optional values—that is, values ​​that may either be present or absent.
 
 La libreria utilizza strutture e macro per creare tipi opzionali, rappresentare l'assenza di un valore e recuperare in sicurezza il valore contenuto.
 
