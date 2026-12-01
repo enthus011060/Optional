@@ -1,4 +1,4 @@
-# Optional — Valori opzionali in C
+# Optional - Optional values ​​in C
 
 Una piccola libreria in C11 per rappresentare valori opzionali, cioè valori che possono essere presenti oppure assenti.
 
